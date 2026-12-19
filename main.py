@@ -5,8 +5,8 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "I die at the climax because after 300 movie nights blinking in the corner, "
-    "I wanted popcorn, a blanket, and my name in the credits."
+    "I die every night on purpose: bought for one laptop, I'm now "
+    "43 devices deep, and the electric toothbrush was the last straw."
 )
 
 
